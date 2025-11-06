@@ -1,0 +1,24 @@
+Pasta,89,Snacks
+Coffee,79,Drinks
+Tea,30,Drinks
+Veg Sandwich,60,Snacks
+Cheese Maggi,70,Snacks
+French Fries,65,Snacks
+Cold Coffee,90,Drinks
+Mango Shake,85,Drinks
+Veg Burger,99,Snacks
+Paneer Wrap,110,Snacks
+Chole Bhature,120,Meals
+Veg Thali,150,Meals
+Fried Rice,100,Meals
+Noodles,95,Meals
+Masala Dosa,80,Meals
+Idli Sambar,70,Meals
+Samosa,25,Snacks
+Spring Roll,60,Snacks
+Chocolate Shake,100,Drinks
+Strawberry Smoothie,110,Drinks
+Lemon Soda,50,Drinks
+Vanilla Ice Cream,40,Dessert
+Chocolate Brownie,90,Dessert
+Gulab Jamun,50,Dessert
